@@ -1,0 +1,27 @@
+<% if(success && success.length > 0){ %>
+    <div class="alert alert-success alert-dismissable fade show d-flex justify-content-between align-items-center col-6 offset-3" role="alert">
+        <span><%= success %></span>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+<% } %>
+
+<% if(failure && failure.length > 0){ %>
+    <div class="alert alert-danger alert-dismissable fade show d-flex justify-content-between align-items-center col-6 offset-3" role="alert">
+        <span><%= failure %></span>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+<% } %>
+
+<% if(errorFlash && errorFlash.length > 0){ %>
+    <div class="alert alert-danger alert-dismissable fade show d-flex justify-content-between align-items-center col-6 offset-3" role="alert">
+        <span><%= errorFlash %></span>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+<% } %>
+
+<% if(error && error.length > 0){ %>
+    <div class="alert alert-danger alert-dismissable fade show d-flex justify-content-between align-items-center col-6 offset-3" role="alert">
+        <span><%= error %></span>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+<% } %>
